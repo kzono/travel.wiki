@@ -24,8 +24,8 @@
 ## まな板
 ## 調味料類
 
-# ゴミ袋
-# ウェットシート、トイレットペーパー
+## ゴミ袋
+## ウェットシート、トイレットペーパー
 # ライト類
 ## LEDランタン
 - [Rayovac Sportsman Extreme 300-Lumen LED ランタン](https://www.amazon.co.jp/gp/product/B0018S4XIS/ref=ppx_od_dt_b_asin_title_s00)
