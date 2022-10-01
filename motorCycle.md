@@ -37,3 +37,7 @@
 - [【台風対策】簡易バイクガレージを固定する6つの方法](https://oyajinokodo.com/how-to-fix-a-simple-garage)
 - [【バイク用品】 ドッペルギャンガー バイクシェルター3 DCC570-BK](https://mototabilog.hatenablog.com/entry/bikeshelter)]
 
+下が土の場合は湿気が気になるところ。コンクリートやアスファルトだと湿気対策は不要？
+- [バイク置き場所　バイクガレージの床　敷物](https://www.ziziblog.com/gareeziyuka/)
+- [ガレージからイベントまで使える万能フロアタイル「TECTile」を実際に使ってみた！](https://news.webike.net/parts-gears/237519/)
+
