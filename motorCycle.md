@@ -35,3 +35,5 @@
 台風対策として、重しが必要となるみたい。
 - [簡易バイクガレージ （ ドッペルギャンガー DCC330L-GY ）](https://imp.webike.net/diary/214298/)
 - [【台風対策】簡易バイクガレージを固定する6つの方法](https://oyajinokodo.com/how-to-fix-a-simple-garage)
+- [【バイク用品】 ドッペルギャンガー バイクシェルター3 DCC570-BK](https://mototabilog.hatenablog.com/entry/bikeshelter)]
+
