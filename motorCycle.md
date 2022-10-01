@@ -28,7 +28,10 @@
 雨よけと盗難防止の意味でバイクカバーを考えていたが、バイクや自転車用の簡易ガレージというものがあるのを発見！バイクカバーより楽そう。
 
  - [DoppelGanger バイクガレージ](https://www.doppelganger.jp/product_list/motorcycle/garage_motorcycle/)
+ - [BIKE SHELTER 3](https://www.doppelganger.jp/product/dcc570-bk/)
  - [KOMINE AK-103 モーターサイクルドーム(Lサイズ)](http://komineshop.shop21.makeshop.jp/shopdetail/000000000479/)
+ - [BIKE BARN　バイクバーン](https://cooride.com/bikebarn/)
 
 台風対策として、重しが必要となるみたい。
 - [簡易バイクガレージ （ ドッペルギャンガー DCC330L-GY ）](https://imp.webike.net/diary/214298/)
+- [【台風対策】簡易バイクガレージを固定する6つの方法](https://oyajinokodo.com/how-to-fix-a-simple-garage)
