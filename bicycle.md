@@ -4,3 +4,10 @@
 
 # クロスバイク
 - [ESCAPE RX DISC](https://www.giant.co.jp/giant19/bike_datail.php?p_id=00000208)
+
+# メンテナンス記録
+## 2022/10/8 
+-（タイヤ＋チューブ）ｘ前後輪
+- チェーン
+- グリップシフト＋ワイヤー
+- グリップ
