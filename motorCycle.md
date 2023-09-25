@@ -11,7 +11,7 @@
  - [【タナックス キャンピングシートバッグ２】100泊以上使用した私が徹底的にレビューします！](https://gumisolocamp.com/camping-seat-bag2/)
 
 ## リアキャリア
-
+- [トリシティ用　リアキャリア wca-12](https://world-walk.com/parts/caria/wca-12/)
 ## ヘルメット
 
 ## 保険
