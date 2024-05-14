@@ -25,3 +25,5 @@ Welcome to the travel wiki!
 ## 道の駅
 
 ## 猫島
+
+## 温泉
