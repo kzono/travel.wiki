@@ -19,6 +19,7 @@ Welcome to the travel wiki!
 
 ## 朝市
  -[全国各地の”朝市”47選！早起きは三文の徳★新鮮・美味しい・安いがいっぱい！](https://www.jalan.net/news/article/218568/)
+ -[【全国・おでかけ】とれたて鮮魚を味わおう！おすすめの市場・朝市28選](https://tabiiro.jp/higaeri/article/zenkoku-ichiba/)
 
 ## 国立公園
 
