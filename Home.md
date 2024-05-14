@@ -23,3 +23,5 @@ Welcome to the travel wiki!
 ## 国立公園
 
 ## 道の駅
+
+## 猫島
