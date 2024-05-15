@@ -26,7 +26,8 @@
 - [SBI みんなのバイク保険](https://www.n-ssi.co.jp/catalogue/bike/)
 
 ## 防犯グッズ
-
+地球ロックのためのアンカー（コンクリートブロック）
+- [ごろごろアンカーＣ型・ごろごろアンカーＡ型　](https://www.kanamonoya.co.jp/catena/gorogoro/gorogoroannka-.html)
 ## ドライブレコーダー
 
 ## レインウェア
