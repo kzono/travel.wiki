@@ -30,6 +30,9 @@
 - [ごろごろアンカーＣ型・ごろごろアンカーＡ型　](https://www.kanamonoya.co.jp/catena/gorogoro/gorogoroannka-.html)
 自宅前の公園の金網フェンスに地球ロックできそうな気がする！
 
+ロックやアラームなど。
+- [トリシティの防犯・盗難対策（2）](http://seireik.seesaa.net/article/453860966.html)]
+
 ## ドライブレコーダー
 
 ## レインウェア
