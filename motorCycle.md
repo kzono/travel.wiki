@@ -17,7 +17,7 @@
  - [TANAX キャンピングシートバッグ２_MFK-254](https://www.tanax.co.jp/product/motofizz/mfk-254)
  - [【タナックス キャンピングシートバッグ２】100泊以上使用した私が徹底的にレビューします！](https://gumisolocamp.com/camping-seat-bag2/)
  - [誰でもできる「ｷｬﾝﾋﾟﾝｸﾞｼｰﾄﾊﾞｯｸ2にＫｼｽﾃﾑﾍﾞﾙﾄの導入」♪](https://www.youtube.com/watch?v=i0fCepiU35w)
-
+ - [総工費400円！！トリシティにキャンピングシートバッグ2をしっかりと設置する方法](https://www.youtube.com/watch?v=M_bClAZfCmA)
 ## リアキャリア
 - [トリシティ用　リアキャリア wca-12](https://world-walk.com/parts/caria/wca-12/)
 - [タナックス(TANAX) バイク用荷掛けフック MOTOFIZZ プレートフック3 (ブラック) MF-4729](https://amzn.asia/d/cjYwN3Q)
