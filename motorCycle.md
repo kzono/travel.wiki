@@ -33,6 +33,11 @@
 ロックやアラームなど。
 - [トリシティの防犯・盗難対策（2）](http://seireik.seesaa.net/article/453860966.html)]
 
+トリシティ155 につけられるかが心配だったが、これならつけられるみたい
+- [コミネ(KOMINE) バイク用 リマインダーアラームディスクロック ブラック/イエロー LK-122](https://amzn.asia/d/cobk9UF)
+ユーザ使用例
+ - [Scratch 23Tの愛車](https://minkara.carview.co.jp/userid/435766/car/3486416/profile.aspx)]
+
 ## ドライブレコーダー
 
 ## レインウェア
