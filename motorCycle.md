@@ -19,6 +19,8 @@
 
 ## リアキャリア
 - [トリシティ用　リアキャリア wca-12](https://world-walk.com/parts/caria/wca-12/)
+- [タナックス(TANAX) バイク用荷掛けフック MOTOFIZZ プレートフック3 (ブラック) MF-4729](https://amzn.asia/d/cjYwN3Q)
+
 ## ヘルメット
 - [SHOEI Z-8](https://www.shoei.com/products/helmet/fullface/z-8/)
 - [ARAI RX-7X](https://www.arai.co.jp/jpn/fullface/r7x_top.html)
