@@ -16,6 +16,7 @@
 ## シートバッグ
  - [TANAX キャンピングシートバッグ２_MFK-254](https://www.tanax.co.jp/product/motofizz/mfk-254)
  - [【タナックス キャンピングシートバッグ２】100泊以上使用した私が徹底的にレビューします！](https://gumisolocamp.com/camping-seat-bag2/)
+ - [誰でもできる「ｷｬﾝﾋﾟﾝｸﾞｼｰﾄﾊﾞｯｸ2にＫｼｽﾃﾑﾍﾞﾙﾄの導入」♪](https://www.youtube.com/watch?v=i0fCepiU35w)
 
 ## リアキャリア
 - [トリシティ用　リアキャリア wca-12](https://world-walk.com/parts/caria/wca-12/)
