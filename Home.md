@@ -1,7 +1,7 @@
 Welcome to the travel wiki!
 
 # 国内旅行
-
+- [キャンプ場検索サイト hatinosu](https://www.hatinosu.net/)
 ## [[キャンプ|camp]]
 
 ## [[車|car]]
