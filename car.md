@@ -1,4 +1,15 @@
+# 車の種類
 理想としては、ハイエースが積載量が多くて長期旅行には向いている。が、自家用車として日々の足として使うならば、軽自動車がよい。
+## 軽自動車
+- HONDA N-BOX
+- HONDA N-VAN
+- SUZUKI EVERY
+## 普通車
+- TOYOTA SIENTA
+- TOYOTA VOXY
+- HONDA FREED+
+- HONDA STEP WAGON
+
 
 
 # 助手席の座り心地の改善
