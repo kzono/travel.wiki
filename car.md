@@ -26,3 +26,6 @@ Profactのシートクッションを使う。
 * 炊飯器
 ## * クッキングヒーター
 - 
+
+# 工具
+- [[エアゲージ ペンシルタイプ](https://www.monotaro.com/g/04387296/)](https://www.monotaro.com/p/4642/4754/)
