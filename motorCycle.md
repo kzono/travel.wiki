@@ -9,6 +9,9 @@
 
 
 ## トップボックス
+バイクツーリングだと、盗難防止の観点から、鍵を掛けられるハードケースは、ソフトバッグより安心できる。
+- [TR55 BLACK](https://www.shad-japan.com/cases/terra/tr55b/)
+TERAシリーズで揃えると、一つの鍵で、トップケースとサイドパニアケースを統一できる。
 
 ## サイドパニア
 
@@ -18,6 +21,8 @@ Giviなど、上開きなものが多いのだが、それだとシートバッ�
 - [SHAD 【セット売り】TR36 TERRA サイドケース ブラック 左右セット](https://moto.customjapan.net/i/27248027)
 - [SHAD 【セット売り】TR47 TERRA サイドケース ブラック 左右セット](https://moto.customjapan.net/i/27248010)
 容量的にはTR47の方が大きいが、取り付けた時にハンドル幅よりはみ出してしまうかも。1100ならばともかく、250だとデカ過ぎかも。
+
+
 
 # トリシティ155
 
@@ -38,7 +43,13 @@ Giviなど、上開きなものが多いのだが、それだとシートバッ�
  - [【タナックス キャンピングシートバッグ２】100泊以上使用した私が徹底的にレビューします！](https://gumisolocamp.com/camping-seat-bag2/)
  - [誰でもできる「ｷｬﾝﾋﾟﾝｸﾞｼｰﾄﾊﾞｯｸ2にＫｼｽﾃﾑﾍﾞﾙﾄの導入」♪](https://www.youtube.com/watch?v=i0fCepiU35w)
  - [総工費400円！！トリシティにキャンピングシートバッグ2をしっかりと設置する方法](https://www.youtube.com/watch?v=M_bClAZfCmA)
+
+さらに積みたい時は、
+- [TANAX キャンピングシェルベース_MFK-242](https://www.tanax.co.jp/product/motofizz/mfk-242)
+の上に、[キャンピングシートバッグ２_MFK-254](https://www.tanax.co.jp/product/motofizz/mfk-254)
+というのが良さそう。
 ## リアキャリア
+
 - [トリシティ用　リアキャリア wca-12](https://world-walk.com/parts/caria/wca-12/)
 - [タナックス(TANAX) バイク用荷掛けフック MOTOFIZZ プレートフック3 (ブラック) MF-4729](https://amzn.asia/d/cjYwN3Q)
 
