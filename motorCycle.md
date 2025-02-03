@@ -81,6 +81,8 @@ Giviなど、上開きなものが多いのだが、それだとシートバッ�
 - [ごろごろアンカーＣ型・ごろごろアンカーＡ型　](https://www.kanamonoya.co.jp/catena/gorogoro/gorogoroannka-.html)
 
 自宅前の公園の金網フェンスに地球ロックできそうな気がする！
+- [デイトナ(Daytona) バイク用 チェーンロック スチール合金製 42mm幅チェーン LEDライト付きキー1本付属 ストロンガーチェーンロック 2.0m 95398](https://amzn.asia/d/86UjOyJ)
+- [ABUS(アブス) バイク用ディスクロック ピクセルイエロー ディテクト7000RS1 (Detecto7000 RS1)](https://amzn.asia/d/57lIhNy)
 
 ロックやアラームなど。
 - [トリシティの防犯・盗難対策（2）](http://seireik.seesaa.net/article/453860966.html)]
