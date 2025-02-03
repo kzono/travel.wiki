@@ -47,6 +47,7 @@
 ### チェーンロック
 自宅前の公園の金網フェンスに地球ロックできそうな気がする！
 - [デイトナ(Daytona) バイク用 チェーンロック スチール合金製 42mm幅チェーン LEDライト付きキー1本付属 ストロンガーチェーンロック 2.0m 95398](https://amzn.asia/d/86UjOyJ)
+- [Homwarm バイクロック チェーンロック バイク 自転車 ワイヤーロック φ(直径)22mm×1200ｍｍ 頑丈 盗難防止 鍵3本セット (きいろ)](https://amzn.asia/d/3ViQsIR)
 ### ディスクロック
 - [ABUS(アブス) バイク用ディスクロック ピクセルイエロー ディテクト7000RS1 (Detecto7000 RS1)](https://amzn.asia/d/57lIhNy)
 
@@ -58,6 +59,10 @@
 - [コミネ(KOMINE) バイク用 リマインダーアラームディスクロック ブラック/イエロー LK-122](https://amzn.asia/d/cobk9UF)
 ユーザ使用例
  - [Scratch 23Tの愛車](https://minkara.carview.co.jp/userid/435766/car/3486416/profile.aspx)]
+### U字ロック
+- []()
+
+
 
 ## ドライブレコーダー
 
