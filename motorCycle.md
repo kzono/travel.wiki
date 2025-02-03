@@ -1,7 +1,7 @@
 バイク
 # [HONDA rebel 250 S](https://github.com/kzono/travel/wiki/HONDA_rebel_250_S)
  
-# トリシティ155
+# [YAMAHA トリシティ155](https://github.com/kzono/travel/wiki/YAMAHA_Tricity_155)
 
 ## サイドバッグ
 リアボックスだと重心が高くなるので避けたい。見た目も余り好きじゃない。サイドバッグであれば重心を下げられる。
@@ -25,10 +25,6 @@
 - [TANAX キャンピングシェルベース_MFK-242](https://www.tanax.co.jp/product/motofizz/mfk-242)
 の上に、[キャンピングシートバッグ２_MFK-254](https://www.tanax.co.jp/product/motofizz/mfk-254)
 というのが良さそう。
-## リアキャリア
-
-- [トリシティ用　リアキャリア wca-12](https://world-walk.com/parts/caria/wca-12/)
-- [タナックス(TANAX) バイク用荷掛けフック MOTOFIZZ プレートフック3 (ブラック) MF-4729](https://amzn.asia/d/cjYwN3Q)
 
 ## ヘルメット
 - [SHOEI Z-8](https://www.shoei.com/products/helmet/fullface/z-8/)
