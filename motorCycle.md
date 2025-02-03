@@ -39,6 +39,7 @@
 ## 保険
 事故に備えた任意保険だけでなく、盗難保険もあったほうが良い。
 - [SBI みんなのバイク保険](https://www.n-ssi.co.jp/catalogue/bike/)
+- [バイク盗難保険はZuttoRideClubがおすすめな7つの理由](https://ludo-space.com/bike-insurance-reason/)
 
 ## 防犯グッズ
 自宅での駐輪と出先・旅行中の駐輪の両方を考慮する必要がある。
