@@ -6,9 +6,7 @@
 ## サイドバッグ
 リアボックスだと重心が高くなるので避けたい。見た目も余り好きじゃない。サイドバッグであれば重心を下げられる。
 
- - [TANAX ツアーシェルケース２_MFK-257](https://www.tanax.co.jp/product/motofizz/mfk-257)
- - [【TANAX】ツアーシェルケース２！パッキングから取付、弱点まで徹底レビュー](https://camp.garage1.net/tourshellcase2/)
- - [トリシティ125 サイドバッグ取り付け方法 変更して見ました](https://ameblo.jp/seimenki-sor/entry-12794590603.html)
+  - [トリシティ125 サイドバッグ取り付け方法 変更して見ました](https://ameblo.jp/seimenki-sor/entry-12794590603.html)
  - [サイドバッグサポート取付](https://minkara.carview.co.jp/userid/2743062/car/3390231/7414198/note.aspx)
 
 取り付け方が問題になりそう。ツアーシェルケース2をトリシティに付けようとすると、〜〜シート下に左右を横断するように固定するので、給油の時に邪魔になりそう。〜〜
@@ -20,6 +18,8 @@
  - [【タナックス キャンピングシートバッグ２】100泊以上使用した私が徹底的にレビューします！](https://gumisolocamp.com/camping-seat-bag2/)
  - [誰でもできる「ｷｬﾝﾋﾟﾝｸﾞｼｰﾄﾊﾞｯｸ2にＫｼｽﾃﾑﾍﾞﾙﾄの導入」♪](https://www.youtube.com/watch?v=i0fCepiU35w)
  - [総工費400円！！トリシティにキャンピングシートバッグ2をしっかりと設置する方法](https://www.youtube.com/watch?v=M_bClAZfCmA)
+- [TANAX ツアーシェルケース２_MFK-257](https://www.tanax.co.jp/product/motofizz/mfk-257)
+ - [【TANAX】ツアーシェルケース２！パッキングから取付、弱点まで徹底レビュー](https://camp.garage1.net/tourshellcase2/)
 
 さらに積みたい時は、
 - [TANAX キャンピングシェルベース_MFK-242](https://www.tanax.co.jp/product/motofizz/mfk-242)
