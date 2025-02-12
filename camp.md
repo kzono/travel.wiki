@@ -26,7 +26,7 @@
 - [【2025年最新】ガソリンバーナーのおすすめ人気ランキング10選](https://camphack.nap-camp.com/3060)
 
 - MSR Dragonfly
-- MSR Whisper 
+- MSR Whisper Lite International
 - Optimus NOVA
 - Optimus 
 - [SOTO Muka ストーブ](https://camphack.nap-camp.com/792)
