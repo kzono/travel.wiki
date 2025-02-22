@@ -3,6 +3,12 @@
 # ポータブル電源
 
 # IHヒーター
+- [アイリスオーヤマ(IRIS OHYAMA) IHコンロ 1口 IHクッキングヒーター 1400W 卓上 デザイン IHK-T37-B ブラック](https://amzn.asia/d/aNs4q1q)
+- [アイリスオーヤマ IHコンロ 1口 IHクッキングヒーター 1000W 卓上 デザイン IHK-T38-B ブラック](https://amzn.asia/d/0VpFx5y)
+- [山善] IHコンロ IHクッキングヒーター 卓上 小型 一人暮らし 二人暮らし 1400W 高火力 火力調整6段階 保温 IH調理器 マグネットプラグ仕様 ブラック YEN-S140(B)](https://amzn.asia/d/dLzXg8X)
+- [dretec(ドリテック) IH クッキングヒーター コンロ 一人用 1口 ヒーター 卓上 台](https://amzn.asia/d/bgeT5j8)
+
+
 
 # 炊飯器
 - [MITORI 2段式 コロナ感染抑える高速弁当箱炊飯器 0.5-1.5合 ひとり暮らし用](https://amzn.asia/d/iGTJI44)
