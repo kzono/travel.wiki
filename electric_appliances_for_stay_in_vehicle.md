@@ -2,7 +2,7 @@
 
 # ポータブル電源
 - [Jackery ポータブル電源 2000 New](https://www.jackery.jp/products/explorer-2000-new)
-
+- [Jackery ポータブル電源 1000 New](https://www.jackery.jp/products/explorer-1000-new)
 
 # IHヒーター
 - [アイリスオーヤマ(IRIS OHYAMA) IHコンロ 1口 IHクッキングヒーター 1400W 卓上 デザイン IHK-T37-B ブラック](https://amzn.asia/d/aNs4q1q)
