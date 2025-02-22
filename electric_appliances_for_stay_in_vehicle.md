@@ -4,6 +4,8 @@
 - [Jackery ポータブル電源 2000 New](https://www.jackery.jp/products/explorer-2000-new)
 - [Jackery ポータブル電源 1000 New](https://www.jackery.jp/products/explorer-1000-new)
 
+値段と重さ、AC出力の数を考えると、 1000W を2個買ったほうが良いかもしれない。
+
 # IHヒーター
 - [アイリスオーヤマ(IRIS OHYAMA) IHコンロ 1口 IHクッキングヒーター 1400W 卓上 デザイン IHK-T37-B ブラック](https://amzn.asia/d/aNs4q1q)
 - [アイリスオーヤマ IHコンロ 1口 IHクッキングヒーター 1000W 卓上 デザイン IHK-T38-B ブラック](https://amzn.asia/d/0VpFx5y)
