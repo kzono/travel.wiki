@@ -14,5 +14,6 @@ MGRのベッドキットがよさそう。
 
 # 寝具
 ## マット
+- [GOKUMIN マットレス relax gorone mat](https://amzn.asia/d/hr7qeB7)
 
 ## シュラフ
