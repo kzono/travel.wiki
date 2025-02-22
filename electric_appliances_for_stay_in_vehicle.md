@@ -3,6 +3,7 @@
 # ポータブル電源
 - [Jackery ポータブル電源 2000 New](https://www.jackery.jp/products/explorer-2000-new)
 - [Jackery ポータブル電源 1000 New](https://www.jackery.jp/products/explorer-1000-new)
+- [Jackery ポータブル電源 1000 Plus](https://www.jackery.jp/products/explorer-1000-plus-portable-power-station)
 
 値段と重さ、AC出力の数を考えると、 1000Wh を2個買ったほうが良いかもしれない。
 
