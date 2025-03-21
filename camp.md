@@ -1,6 +1,7 @@
 
 # テント類
 ## テント
+- [アライ　ドマドームライト2](https://www.amazon.co.jp/%E3%82%A2%E3%83%A9%E3%82%A4%E3%83%86%E3%83%B3%E3%83%88-ARAI-TENT-%E3%83%89%E3%83%9E%E3%83%89%E3%83%BC%E3%83%A0%E3%83%A9%E3%82%A4%E3%83%882-2%E4%BA%BA%E7%94%A8/dp/B00280WJUO)
 ## コット
 - [Moon Lence](https://www.amazon.co.jp/dp/B0C49JBJ4P?tag=mybest_presses_20451_53-22&th=1)
 - [BROOKLYN OUTDOOR COMPANY](https://www.amazon.co.jp/dp/B0BFVRSQQB?tag=mybest_presses_20451_53-22&th=1)
