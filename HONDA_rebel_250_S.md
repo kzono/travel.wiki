@@ -19,7 +19,7 @@ HONDA rebel 250 S
 
 ## トップボックス
 バイクツーリングだと、盗難防止の観点から、鍵を掛けられるハードケースは、ソフトバッグより安心できる。
-- [TR55 BLACK](https://www.shad-japan.com/cases/terra/tr55b/)
+- [SHAD TR55 BLACK](https://www.shad-japan.com/cases/terra/tr55b/)
 TERAシリーズで揃えると、一つの鍵で、トップケースとサイドパニアケースを統一できる。
 
 ## サイドパニア
