@@ -28,7 +28,7 @@
 - MSR Dragonfly
 - MSR Whisper Lite International
 - Optimus NOVA
-- Optimus 
+- Optimus polaris
 - [SOTO Muka ストーブ](https://camphack.nap-camp.com/792)
 - SOTO
 - Purimos
