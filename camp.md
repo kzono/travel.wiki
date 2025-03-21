@@ -27,11 +27,11 @@
 
 - MSR Dragonfly
 - MSR Whisper Lite International
-- Optimus NOVA
+- [Optimus NOVA](https://www.amazon.co.jp/%E3%82%AA%E3%83%97%E3%83%86%E3%82%A3%E3%83%9E%E3%82%B9-OPTIMUS-11010-NOVA/dp/B001MP5TM6)
 - Optimus polaris
 - [SOTO Muka ストーブ](https://camphack.nap-camp.com/792)
 - SOTO
-- Purimos
+- Primo's
 ## ライター（とマッチ）
 - [SOTO スライドガストーチ　ST-480C　](https://soto.shinfuji.co.jp/products/st-480c/)
 - [SOTO スライドガストーチ　ST-480C](https://www.amazon.co.jp/%E3%82%BD%E3%83%88-SOTO-%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E3%82%AC%E3%82%B9%E3%83%88%E3%83%BC%E3%83%81-ST-480C-%E5%B9%853-8%C3%97%E5%A5%A5%E8%A1%8C1-8%C3%97%E9%AB%98%E3%81%9511-18-5cm/dp/B08SQ63YPV/ref=asc_df_B08SQ63YPV?mcid=67bae3601b043e05b9e561d5ecaa80c0&th=1&tag=jpgo-22&linkCode=df0&hvadid=707464721500&hvpos=&hvnetw=g&hvrand=12927903177444104915&hvpone=&hvptwo=&hvqmt=&hvdev=t&hvdvcmdl=&hvlocint=&hvlocphy=1009328&hvtargid=pla-1210763663207&gad_source=1)
