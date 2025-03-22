@@ -78,7 +78,9 @@
 
 
 ## ドライブレコーダー
+- [Kaedear ドラレコ付モデル](https://a.r10.to/hkTZbz)
 
+- [TANAX AIO-5 SRS-015](https://amzn.asia/d/5Txixvs)
 ## レインウェア
 
 ## 工具
