@@ -8,3 +8,5 @@ GoProしか知らなかったのだが、時代は変わっていたらしい。
 
 # アクションカメラ
 - [Insta360 Ace pro 2](https://store.insta360.com/product/ace-pro-2)
+
+- [DJI Osmo pocket 3](https://store.dji.com/jp/product/osmo-pocket-3)
