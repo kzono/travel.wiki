@@ -7,4 +7,4 @@ GoProしか知らなかったのだが、時代は変わっていたらしい。
 - 本家[Insta360 X4 バイク マルチビューキット](https://store.insta360.com/product/x4)
 
 # アクションカメラ
-- [Insta360 Ace pro](https://store.insta360.com/product/ace-pro-2)
+- [Insta360 Ace pro 2](https://store.insta360.com/product/ace-pro-2)
