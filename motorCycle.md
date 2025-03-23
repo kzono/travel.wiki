@@ -35,6 +35,8 @@
 
 ## グローブ
 
+## シューズ
+- [SCOYCOシューズ](https://online.hatoya.co.jp/collections/scoyco_shoes)
 
 ## 保険
 事故に備えた任意保険だけでなく、盗難保険もあったほうが良い。
