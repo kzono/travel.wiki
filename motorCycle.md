@@ -34,7 +34,7 @@
 - [デイトナ(Daytona) バイク用 ヘルメット シールド 曇り止め 27ml](https://amzn.asia/d/5GuJYnY)
 
 ## グローブ
-
+- [Kaedear(カエディア) バイク用グローブ バイク グローブ 本革 ゴートスキン レザー バイク用 手袋 フォアグラさん監修 バイクが上手くなるグローブ KDR-RC-GL2 (XS, ブラック)](https://amzn.asia/d/f1L9hvp)
 ## シューズ
 - [SCOYCOシューズ](https://online.hatoya.co.jp/collections/scoyco_shoes)
 
