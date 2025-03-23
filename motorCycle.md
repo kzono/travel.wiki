@@ -27,8 +27,8 @@
 というのが良さそう。
 
 ## ヘルメット
-- [SHOEI Z-8](https://www.shoei.com/products/helmet/fullface/z-8/)
-- [ARAI RX-7X](https://www.arai.co.jp/jpn/fullface/r7x_top.html)
+- [SHOEI Z-8](https://www.shoei.com/products/helmet/fullface/z-8/) 35.1 x 26.1 x 26.0 cm; 1.41 kg
+- [ARAI RX-7X](https://www.arai.co.jp/jpn/fullface/r7x_top.html)　‎35.2 x 29.39 x 27.61 cm; 2.18 kg
 
 シールドの曇り止め
 - [デイトナ(Daytona) バイク用 ヘルメット シールド 曇り止め 27ml](https://amzn.asia/d/5GuJYnY)
