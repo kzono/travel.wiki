@@ -17,16 +17,17 @@ HONDA rebel 250 S
 - [スペシャルパーツ武川(TAKEGAWA) リアキャリア レブル250(MC49)/500(PC60) 09-11-0329](https://amzn.asia/d/24QGv0U)
 
 
-## トップボックス
+## フルパニア化
+
 バイクツーリングだと、盗難防止の観点から、鍵を掛けられるハードケースは、ソフトバッグより安心できる。
 ### SHAD
 当初は、SHAD の TERAシリーズで揃えようと思った。
-- [SHAD TR55 BLACK](https://www.shad-japan.com/cases/terra/tr55b/)
 TERAシリーズで揃えると、一つの鍵で、トップケースとサイドパニアケースを統一できる。
+- トップボックス [SHAD TR55 BLACK](https://www.shad-japan.com/cases/terra/tr55b/)
 - [アルミ製ベースプレートL ブラック TR37/TR48/TR50/TR55/SH48/SH58X/SH59X](アルミ製ベースプレートL ブラック TR37/TR48/TR50/TR55/SH48/SH58X/SH59X)
-## サイドパニア
 
-Giviなど、上開きなものが多いのだが、それだとシートバッグを乗せた時に、サイドパニアから荷物を取り出せなくなる。
+
+サイドケースはGiviなど、上開きなものが多いのだが、それだとシートバッグを乗せた時に、サイドパニアから荷物を取り出せなくなる。
 それを考えると、横開きのものが良い。[SHADのTERAシリーズ](https://www.shad-japan.com/cases/terra/)が良さそう。
 
 - [SHAD 【セット売り】TR36 TERRA サイドケース ブラック 左右セット](https://moto.customjapan.net/i/27248027)
@@ -38,11 +39,23 @@ Giviなど、上開きなものが多いのだが、それだとシートバッ�
 
 では rebel250 につけられる最大のものはどうなるかというと、
 
--【Topケース】 [SH47 RED](https://www.shad-japan.com/cases/top-cases/sh47-red/)
-- 【フィッティングキット】[トップマスターフィッティングキット シーシーバー取付(レブル250/500/1100/エリミネーター/バルカンS) ※プレート付](https://moto.customjapan.net/i/NADTN)
-- 【サイドケース】[SH36](https://www.shad-japan.com/cases/side-cases/sh36/)
-- 【フィッティングキット】[3Pシステムフィッティングキット レブル250/500(17-25)](https://moto.customjapan.net/i/16531413)
+【Topケース】+ 【フィッティングキット】
+- [SH47 RED](https://www.shad-japan.com/cases/top-cases/sh47-red/)
+- [トップマスターフィッティングキット シーシーバー取付(レブル250/500/1100/エリミネーター/バルカンS) ※プレート付](https://moto.customjapan.net/i/NADTN)
+【サイドケース】+ 【フィッティングキット】
+- [SH36](https://www.shad-japan.com/cases/side-cases/sh36/)
+- [3Pシステムフィッティングキット レブル250/500(17-25)](https://moto.customjapan.net/i/16531413)
 
+### givi
+【トップケース】
+- [GIVI OBKE58B TREKKER OUTBACK EVO（ブラックライン）58L](https://www.daytona.co.jp/products/detail/43320/)
+- []()
+車種別フィッティング（別売り）指定モノキーベース（M3/M5など）
+
+【サイドケース】
+- [GIVI DLM30B TREKKER DOLOMITI（ブラックライン）](https://www.daytona.co.jp/products/detail/98634/)
+- [GIVI ジビ E21N E22N SB2000 取り付け ニアケース サイドケース サイドボックス 汎用ホルダー [並行輸入品]](https://amzn.asia/d/hb2QtNi)
+このケースをサイドケースとして使う場合には、取り付け用専用部品はないらしく、汎用ステーを組み合わせて何とか固定するしかないらしい（汗
 
 
 ## ウインドシールド
