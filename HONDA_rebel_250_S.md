@@ -40,7 +40,8 @@ Giviなど、上開きなものが多いのだが、それだとシートバッ�
 
 -【Topケース】 [SH47 RED](https://www.shad-japan.com/cases/top-cases/sh47-red/)
 - 【フィッティングキット】[トップマスターフィッティングキット シーシーバー取付(レブル250/500/1100/エリミネーター/バルカンS) ※プレート付](https://moto.customjapan.net/i/NADTN)
-- 【サイドケース】[SH23](https://www.shad-japan.com/cases/side-cases/sh23/)
+- 【サイドケース】[SH36](https://www.shad-japan.com/cases/side-cases/sh36/)
+- 【フィッティングキット】[3Pシステムフィッティングキット レブル250/500(17-25)](https://moto.customjapan.net/i/16531413)
 
 
 
