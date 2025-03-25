@@ -55,6 +55,7 @@ TERAシリーズで揃えると、一つの鍵で、トップケースとサイ�
 【サイドケース】
 - [GIVI DLM30B TREKKER DOLOMITI（ブラックライン）](https://www.daytona.co.jp/products/detail/98634/)
 - [GIVI ジビ E21N E22N SB2000 取り付け ニアケース サイドケース サイドボックス 汎用ホルダー [並行輸入品]](https://amzn.asia/d/hb2QtNi)
+
 このケースをサイドケースとして使う場合には、取り付け用専用部品はないらしく、汎用ステーを組み合わせて何とか固定するしかないらしい（汗
 
 
