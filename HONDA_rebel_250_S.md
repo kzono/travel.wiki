@@ -19,6 +19,8 @@ HONDA rebel 250 S
 
 ## トップボックス
 バイクツーリングだと、盗難防止の観点から、鍵を掛けられるハードケースは、ソフトバッグより安心できる。
+### SHAD
+当初は、SHAD の TERAシリーズで揃えようと思った。
 - [SHAD TR55 BLACK](https://www.shad-japan.com/cases/terra/tr55b/)
 TERAシリーズで揃えると、一つの鍵で、トップケースとサイドパニアケースを統一できる。
 - [アルミ製ベースプレートL ブラック TR37/TR48/TR50/TR55/SH48/SH58X/SH59X](アルミ製ベースプレートL ブラック TR37/TR48/TR50/TR55/SH48/SH58X/SH59X)
@@ -30,6 +32,17 @@ Giviなど、上開きなものが多いのだが、それだとシートバッ�
 - [SHAD 【セット売り】TR36 TERRA サイドケース ブラック 左右セット](https://moto.customjapan.net/i/27248027)
 - [SHAD 【セット売り】TR47 TERRA サイドケース ブラック 左右セット](https://moto.customjapan.net/i/27248010)
 容量的にはTR47の方が大きいが、取り付けた時にハンドル幅よりはみ出してしまうかも。1100ならばともかく、250だとデカ過ぎかも。
+
+しかし！よくよく調べてみると、TERAシリーズは rebel250 にはつけられないことが判明！ TERAシリーズは AfricaTwin や Transalp といった大型アドベンチャー用らしい。
+かろうじて rebel1100 にはつけられそうだったが、rebel250/rebel500 には無理らしい。
+
+では rebel250 につけられる最大のものはどうなるかというと、
+
+-【Topケース】 [SH47 RED](https://www.shad-japan.com/cases/top-cases/sh47-red/)
+- 【フィッティングキット】[トップマスターフィッティングキット シーシーバー取付(レブル250/500/1100/エリミネーター/バルカンS) ※プレート付](https://moto.customjapan.net/i/NADTN)
+- 【サイドケース】[SH23](https://www.shad-japan.com/cases/side-cases/sh23/)
+
+
 
 ## ウインドシールド
 スマートモニターをナビ用として付ける場合、視線を下げすぎないでよいようにマウントバーをつけてそこにモニタをつけることになる。
