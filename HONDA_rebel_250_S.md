@@ -60,7 +60,8 @@ TERAシリーズで揃えると、一つの鍵で、トップケースとサイ�
 
 ### coocase
 givi よりやすいよさげなトップケースを発見！
-- [coocase トップボックス 65L](https://www.big-advance.site/c/157/2501/works/detail/14)
+- [coocase トップボックス Q3 65L　ダークグレー](https://www.big-advance.site/c/157/2501/works/detail/14)
+- [coocase トップボックス Q3 65L ブラック](https://www.big-advance.site/c/157/2501/works/detail/32)
 
 
 ## ウインドシールド
