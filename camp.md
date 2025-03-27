@@ -62,8 +62,9 @@
 ## ウェットシート、トイレットペーパー
 # ライト類
 ## LEDランタン
-- [Goal Zero LEDランタンLIGHTHOUSE MICRO FLASH](https://goalzero.jpn.com/product/lighthouse-micro-flash-usb-rechargeable-lantern/)
-- []()
+- Amazon [Goal Zero LEDランタンLIGHTHOUSE MICRO FLASH](https://goalzero.jpn.com/product/lighthouse-micro-flash-usb-rechargeable-lantern/)
+- Rakuten [Goal Zero LEDランタンLIGHTHOUSE MICRO FLASH](https://item.rakuten.co.jp/kkpli/lighthouse-flash/)
+- [Soomloom Lumina5000](https://www.soomloom.shop/products/detail/217)
 - [Ledlenser ML4 Warm light](https://www.amazon.co.jp/dp/B08FBFPVRT/)
 - [Rayovac Sportsman Extreme 300-Lumen LED ランタン](https://www.amazon.co.jp/gp/product/B0018S4XIS/ref=ppx_od_dt_b_asin_title_s00)
 ## ヘッドランプ
