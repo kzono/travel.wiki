@@ -76,5 +76,6 @@
 - [Helinox chair one](https://amzn.asia/d/6TUMZMG)
 
 ## テーブル
+- [キャプテンスタック　アルミローテーブル](https://amzn.asia/d/fyVUDg9)
 
 
