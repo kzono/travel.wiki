@@ -77,5 +77,6 @@
 
 ## テーブル
 - [キャプテンスタック　アルミローテーブル](https://amzn.asia/d/fyVUDg9)
+- [MoonLence アルミテーブル](https://amzn.asia/d/hJ8hpik)
 
 
