@@ -18,7 +18,8 @@
 前室が広いテントの場合、バイクツーリング前提ならばタープは贅沢品かもしれない。
 - [DD Tarp 4×4](https://amzn.asia/d/bE9k2xd)
 - [FIELDOOR 伸縮式 アルミテントポール 直径28mm (高さ89～230cm)](https://amzn.asia/d/51TUxeV)
-## 補修用テープ
+- [DaLaCa パラコード](https://amzn.asia/d/ci93Sk0)
+## 補修用テープ.
 # 寝具
 ## シュラフ
 - [モンベル(mont-bell) 寝袋 UL.スーパースパイラル ダウンハガー 800 ](https://amzn.asia/d/6n8RaJV)
