@@ -14,6 +14,9 @@
 ## グランドシート
 - [アライ　ドマドーム2 アンダーシート](https://amzn.asia/d/8VVRu62)
 - [マエヒロドームDUO（42165）用のグランドシート](https://outdoor.daytona.co.jp/products/0106006)
+## タープ
+前室が広いテントの場合、バイクツーリング前提ならばタープは贅沢品かもしれない。
+- [DD Tarp 4×4](https://amzn.asia/d/bE9k2xd)
 ## 補修用テープ
 # 寝具
 ## シュラフ
