@@ -13,6 +13,7 @@
 - [TOMOUNT](https://www.amazon.co.jp/dp/B0CDNYJH7Y?tag=mybest_presses_20451_53-22&th=1)
 ## グランドシート
 - [アライ　ドマドーム2 アンダーシート](https://amzn.asia/d/8VVRu62)
+- [マエヒロドームDUO（42165）用のグランドシート](https://outdoor.daytona.co.jp/products/0106006)
 ## 補修用テープ
 # 寝具
 ## シュラフ
