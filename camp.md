@@ -19,6 +19,8 @@
 - [DD Tarp 4×4](https://amzn.asia/d/bE9k2xd)
 - [FIELDOOR 伸縮式 アルミテントポール 直径28mm (高さ89～230cm)](https://amzn.asia/d/51TUxeV)
 - [DaLaCa パラコード](https://amzn.asia/d/ci93Sk0)
+- [フリール(Freell) テント ペグ](https://amzn.asia/d/76Q3Rom) 購入済。
+- [エリッゼ（ELLISSE）鍛造ペグ エリッゼステーク 28cm](https://amzn.asia/d/j3nOeuD)
 ## 補修用テープ.
 # 寝具
 ## シュラフ
