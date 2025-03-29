@@ -59,8 +59,8 @@
 - SOTO
 - Primo's
 ## ライター（とマッチ）
-- [SOTO スライドガストーチ　ST-480C　](https://soto.shinfuji.co.jp/products/st-480c/)
-- [SOTO スライドガストーチ　ST-480C](https://amzn.asia/d/6S1fiGu)
+- SOTO 本家 [SOTO スライドガストーチ　ST-480C　](https://soto.shinfuji.co.jp/products/st-480c/)
+- Amazon [SOTO スライドガストーチ　ST-480C](https://amzn.asia/d/6S1fiGu)
 
 ## クッカー
 
