@@ -12,7 +12,11 @@
 性能と値段、コストパフォーマンスを考えると、[キャンピングムーンの SOLO-A4](https://www.campingmoon.co.jp/shopdetail/000000000750/ct54/page1/brandname/) がよさそう。
 
 # 焚き火シート
+- [焚き火台シート](https://amzn.asia/d/jfZKjIT)
 
+# 炭ばさみ
+- [キャプテンスタッグ　炭ばさみ](https://amzn.asia/d/b5UEgCR)
 # グローブ
-
+- [耐熱グローブ](https://amzn.asia/d/jc0jSXY)
 # 火吹き棒
+- [山麓工房　火吹き棒](https://amzn.asia/d/0PgtTo8)　なんと無期限保証！
