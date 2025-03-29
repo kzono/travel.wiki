@@ -4,7 +4,7 @@
 - [アライ　ドマドームライト2](https://amzn.asia/d/4Ssn8ph) 購入済。1人用小型軽量。
 - デイトナ　[MAEHIRO DOME DUOg](https://outdoor.daytona.co.jp/products/0101009) 2人用。前室が広い！欲しい
 
-
+ドマドームライト2に[MAEHIRO SHELTER](https://outdoor.daytona.co.jp/products/0102003)を組み合わせれば、広い前室を実現できる！
 ## コット
 - [ヘリノックス　コットワン　コンパーチブル](https://amzn.asia/d/e8KOiye)
 - [ヘリノックス　アウトドア　コットレッグ](https://amzn.asia/d/8xVxZ97)
