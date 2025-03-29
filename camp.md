@@ -86,6 +86,11 @@
 
 # 椅子とテーブル
 ## 椅子
+ヘリノックスが定番らしい。重さ・コンパクトさ、座面の高さなどがトレードオフになるらしい。
+- [ヘリノックス　チェアグラウンド](https://amzn.asia/d/cc4FeIo) 徒歩用
+- [ヘリノックス　チェアゼロ](https://amzn.asia/d/5IZcWFy) 自転車用
+- [ヘリノックス　チェアワン](https://amzn.asia/d/3tzXVaj) バイク用
+- [ヘリノックス　チェアツー](https://amzn.asia/d/gluf1Et) 自動車用
 - [Helinox chair one](https://amzn.asia/d/6TUMZMG)
 
 ## テーブル
