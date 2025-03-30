@@ -6,11 +6,15 @@
 
 ドマドームライト2に[MAEHIRO SHELTER](https://outdoor.daytona.co.jp/products/0102003)を組み合わせれば、広い前室を実現できる！
 ## コット
+### 2way
 - [ヘリノックス　コットワン　コンパーチブル](https://amzn.asia/d/e8KOiye)
 - [ヘリノックス　アウトドア　コットレッグ](https://amzn.asia/d/8xVxZ97)
 - [VENTLAX 2WAY アジャスタブル コット](https://amzn.asia/d/jk7d54w) ヘリノックスより安く、静音性が高いことで有名らしい。
-- [Moon Lence](https://www.amazon.co.jp/dp/B0C49JBJ4P?tag=mybest_presses_20451_53-22&th=1)
 - [BROOKLYN OUTDOOR COMPANY](https://www.amazon.co.jp/dp/B0BFVRSQQB?tag=mybest_presses_20451_53-22&th=1)
+
+### low cot
+2wayよりも軽く、安価。
+- [Moon Lence](https://www.amazon.co.jp/dp/B0C49JBJ4P?tag=mybest_presses_20451_53-22&th=1)
 - [TOMOUNT](https://www.amazon.co.jp/dp/B0CDNYJH7Y?tag=mybest_presses_20451_53-22&th=1)
 ## グランドシート
 - [アライ　ドマドーム2 アンダーシート](https://amzn.asia/d/8VVRu62)
