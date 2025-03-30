@@ -1,11 +1,15 @@
 
 # テント類
-## テント
+## テントとグランドシート
 - [アライ　ドマドームライト2](https://amzn.asia/d/4Ssn8ph) 購入済。1人用小型軽量。
+- [アライ　ドマドーム2 アンダーシート](https://amzn.asia/d/8VVRu62)
 - デイトナ　[MAEHIRO DOME DUOg](https://outdoor.daytona.co.jp/products/0101009) 2人用。前室が広い！欲しい
+- デイトナ　[マエヒロドームDUO（42165）用のグランドシート](https://outdoor.daytona.co.jp/products/0106006)
 
 ドマドームライト2に[MAEHIRO SHELTER](https://outdoor.daytona.co.jp/products/0102003)を組み合わせれば、広い前室を実現できる！
+
 ## コット
+コットもヘリノックスがブランドらしい。高品質だが高い、という評判。
 ### 2way
 - [ヘリノックス　コットワン　コンパーチブル](https://amzn.asia/d/e8KOiye)
 - [ヘリノックス　アウトドア　コットレッグ](https://amzn.asia/d/8xVxZ97)
@@ -16,11 +20,19 @@
 2wayよりも軽く、安価。
 - [Moon Lence](https://www.amazon.co.jp/dp/B0C49JBJ4P?tag=mybest_presses_20451_53-22&th=1)
 - [TOMOUNT](https://www.amazon.co.jp/dp/B0CDNYJH7Y?tag=mybest_presses_20451_53-22&th=1)
-## グランドシート
-- [アライ　ドマドーム2 アンダーシート](https://amzn.asia/d/8VVRu62)
-- [マエヒロドームDUO（42165）用のグランドシート](https://outdoor.daytona.co.jp/products/0106006)
+
+徒歩や自転車ではなくバイクだと思えば、2wayコットを運べる。VENTLAXが購入候補。
+
 ## タープ
 前室が広いテントの場合、バイクツーリング前提ならばタープは贅沢品かもしれない。
+
+強いて言えば、雨の中、やむを得ずテントを設営しなければいけないような場合、タープがあるとインナーテントをぬらさずに設営できる。
+
+多くのテントは、先にインナーテントを立ててからその上にフライシートをかぶせる、という段取りでテントを張る。
+なので、最初から雨が降っている状況でテントを立てようとすると、インナーテントを濡らしてしまう。
+
+それは避けたいので、まずタープを張って雨除けの空間を作り、その下でテントを設営すれば、インナーテントを濡らさずに済む。
+
 - [DD Tarp 4×4](https://amzn.asia/d/bE9k2xd)
 - [FIELDOOR 伸縮式 アルミテントポール 直径28mm (高さ89～230cm)](https://amzn.asia/d/51TUxeV)
 - [DaLaCa パラコード](https://amzn.asia/d/ci93Sk0)
