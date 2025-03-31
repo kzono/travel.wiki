@@ -1,8 +1,8 @@
 Welcome to the travel wiki!
 
 # 国内旅行
-- [キャンプ場検索サイト nap](https://www.nap-camp.com/)
-- [キャンプ場検索サイト hatinosu](https://www.hatinosu.net/)
+## [キャンプ場](campground)
+
 ## [[キャンプ|camp]]
 
 ## [[車|car]]
