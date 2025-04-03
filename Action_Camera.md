@@ -5,6 +5,7 @@ GoProしか知らなかったのだが、時代は変わっていたらしい。
 # 360°カメラ
 - Amazon[Insta360 X4](https://amzn.asia/d/h3xycOh)
 - 本家[Insta360 X4 バイク マルチビューキット](https://store.insta360.com/product/x4)
+- [Insta360 X4 標準レンズガード](https://store.insta360.com/product/x4-standard-lens-guards?c=2970&freelist=gmc&X-Country=JP)
 
 # アクションカメラ
 - [Insta360 Ace pro 2](https://store.insta360.com/product/ace-pro-2)
