@@ -7,6 +7,7 @@
 - 本家 [ピコグリル 398](https://amzn.asia/d/di1M7FD) 高い！ 
 - [キャンピングムーン（CAMPING MOON） A4型 ソログリル 焚き火台 ソロ 焚火台 焚き火グリル ステンレス304 帆布ケース SOLO-A4](https://amzn.asia/d/bVay5zr)五徳は落ちにくい
 - [Tokyo Camp 焚き火台 焚火台 コンパクト ミニ ソロ 軽量 折りたたみ式 セット (焚火飯調理3点セットM)](https://amzn.asia/d/9fgL7aL) 5徳が落ちやすいのが気になる
+- [TOKYO CRAFTS マクライト2](https://amzn.asia/d/4Z1QPGU)
 - [wolfyak](https://amzn.asia/d/5tsWusd) 安い
 
 性能と値段、コストパフォーマンスを考えると、[キャンピングムーンの SOLO-A4](https://www.campingmoon.co.jp/shopdetail/000000000750/ct54/page1/brandname/) がよさそう。
