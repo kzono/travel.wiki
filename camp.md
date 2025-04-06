@@ -24,6 +24,10 @@
 - SOTO
 - Primo's
 ## ライター（とマッチ）
+- SOTO 本家 [SOTO スライドガストーチ　ST-487](https://shop.shinfuji.co.jp/products/st-487)
+- Amazon [SOTO スライドガストーチ　ST-487](https://amzn.asia/d/9MlhDSM)
+
+
 - SOTO 本家 [SOTO スライドガストーチ　ST-480C　](https://soto.shinfuji.co.jp/products/st-480c/)
 - Amazon [SOTO スライドガストーチ　ST-480C](https://amzn.asia/d/6S1fiGu)
 
