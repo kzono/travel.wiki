@@ -30,6 +30,9 @@
 
 - SOTO 本家 [SOTO スライドガストーチ　ST-480C　](https://soto.shinfuji.co.jp/products/st-480c/)
 - Amazon [SOTO スライドガストーチ　ST-480C](https://amzn.asia/d/6S1fiGu)
+ライター用ガス
+- [Topai TokyoPipe ガスボンベ](https://amzn.asia/d/cmSy6QZ)
+
 
 ## クッカー
 
