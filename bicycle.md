@@ -4,10 +4,10 @@
 
 # クロスバイク
 今どきのクロスバイクは油圧ディスクブレーキに移行してきており、内装式でスッキリした見た目になっている。
-- Giant [Escape RX 2 Disc](https://www.giant-bicycles.com/jp/escape-rx-2-disc-2026)
+- Giant [Escape RX 2 Disc](https://www.giant-bicycles.com/jp/escape-rx-2-disc-2026)　11.2kg
 
 より軽量なのはこちら。しかも1万円安い。
- - Kohdaabloom [RAIL DISC EX](https://www.khodaa-bloom.com/bikes/rail/rail-disc-ex/)
+ - Kohdaabloom [RAIL DISC EX](https://www.khodaa-bloom.com/bikes/rail/rail-disc-ex/) 10.3kg
 
 # メンテナンス記録
 ## 2022/10/8 
