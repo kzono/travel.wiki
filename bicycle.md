@@ -6,7 +6,6 @@
 
 - Giant [Contend AR 2](https://www.giant-bicycles.com/jp/contend-ar-2-2022) ¥176,000(税込) 9.7kg (XS)
 - Khodaabloom [FARNA DISC TIAGRA](https://www.khodaa-bloom.com/bikes/farna/farna-disc-tiagra/) ¥196,900（税込）完成車：9.4㎏(500mm)
-- Nesto [ALTERNA DISC](https://www.nestobikes.com/products/alterna_disc-a/) ¥195,800（税込）9.1kg (510mm)
 - Merida [SCULTURA 200](https://www.merida.jp/lineup/road_bike/scultura_200.html) 192,500円 [税込]  完成車重量:　9.7kg(XXS)
 
 選択基準は
@@ -16,6 +15,9 @@
 - 軽量（10kg未満）
 - 価格（20万円未満）
 
+油圧ではなく機械式ディスクブレーキだとやや安くやや軽くなるみたい。
+
+- Nesto [ALTERNA DISC](https://www.nestobikes.com/products/alterna_disc-a/) ¥195,800（税込）9.1kg (510mm)
 
 # クロスバイク
 今どきのクロスバイクは油圧ディスクブレーキに移行してきており、内装式でスッキリした見た目になっている。
