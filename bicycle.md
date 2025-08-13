@@ -6,6 +6,11 @@
 
 - Giant [Contend AR 2](https://www.giant-bicycles.com/jp/contend-ar-2-2022) ¥176,000(税込) 9.7kg (XS)
 - Khodaabloom [FARNA DISC TIAGRA](https://www.khodaa-bloom.com/bikes/farna/farna-disc-tiagra/) ¥196,900（税込）完成車：9.4㎏(500mm)
+選択基準は
+- 油圧ディスクブレーキ
+- ケーブル内装
+- 軽量（10kg未満）
+- 価格（20万円未満）
 
 
 # クロスバイク
