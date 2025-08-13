@@ -1,6 +1,12 @@
 
 日々の日常で使うならば、クロスバイクが良い。
 車に積んで旅先でちょっとだけ乗る、といった使い方ならば、 BROMPTON のようなコンパクトな折りたたみ自転車がよい。BROMPTONならば、軽自動車にも十分積める。
+# ロードバイク
+速く走りたいわけではなく、楽に遠くまで長時間乗り続けたい（有酸素運動）。軽い車体のほうが良い。クロスバイクより軽くできる（高価になるが）
+
+- Giant [Contend AR 2](https://www.giant-bicycles.com/jp/contend-ar-2-2022)
+- Khodaabloom [FARNA DISC TIAGRA](https://www.khodaa-bloom.com/bikes/farna/farna-disc-tiagra/) ¥196,900（税込）完成車：9.4㎏(500mm)
+
 
 # クロスバイク
 今どきのクロスバイクは油圧ディスクブレーキに移行してきており、内装式でスッキリした見た目になっている。
