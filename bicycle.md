@@ -4,7 +4,7 @@
 # ロードバイク
 速く走りたいわけではなく、楽に遠くまで長時間乗り続けたい（有酸素運動）。軽い車体のほうが良い。クロスバイクより軽くできる（高価になるが）
 
-- Giant [Contend AR 2](https://www.giant-bicycles.com/jp/contend-ar-2-2022)
+- Giant [Contend AR 2](https://www.giant-bicycles.com/jp/contend-ar-2-2022) ¥176,000(税込) 9.7kg (XS)
 - Khodaabloom [FARNA DISC TIAGRA](https://www.khodaa-bloom.com/bikes/farna/farna-disc-tiagra/) ¥196,900（税込）完成車：9.4㎏(500mm)
 
 
