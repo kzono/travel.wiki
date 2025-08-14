@@ -19,6 +19,10 @@
 
 - Nesto [ALTERNA DISC](https://www.nestobikes.com/products/alterna_disc-a/) ¥195,800（税込）9.1kg (510mm)
 
+また、定価は20万を超えるが、実売価格は安くなることもあるらしい。こちらはちゃんと油圧ディスクブレーキ、内装ケーブル、しかもコンポーネントが shimano 105 と tiagra のワンランク上！
+- Khodaabloom [FARNA DISC 105](https://www.khodaa-bloom.com/bikes/farna/farna-disc-105/) 9.0kg(500mm)
+- サイクルベースアサヒ 24%OFF! [FARNA DISC 105](https://ec.cb-asahi.co.jp/catalog/products/B04BF9358E2A48D09C50CA9401223C1D) ¥189,772(税込)
+
 # クロスバイク
 今どきのクロスバイクは油圧ディスクブレーキに移行してきており、内装式でスッキリした見た目になっている。
 - Giant [Escape RX 2 Disc](https://www.giant-bicycles.com/jp/escape-rx-2-disc-2026)　11.2kg
