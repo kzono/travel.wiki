@@ -89,3 +89,9 @@
 ### スマートウォッチ
 Garmin　か Polar か？
 
+- Garmin [Forerunner 165](https://www.garmin.co.jp/products/wearables/forerunner-165-black/)
+- Amazon: Garmin [Forerunner 165](https://amzn.asia/d/eaFu51j)
+
+- Polar [Pacer](https://www.polar.com/ja/pacer?sku=900102174)
+  Amazon:[Pacer](https://amzn.asia/d/5pqqvyA)
+
