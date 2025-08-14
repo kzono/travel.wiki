@@ -83,7 +83,9 @@
 
 なので。アームバンド式で計測し、ジョギング時にはスマートウォッチで、サイクリング時にはサイクルコンピュータに表示させたい。
 
-- []()
-- []()
+- [Polar Verity Sense](https://amzn.asia/d/b1uH2FW)
+- [COROS (カロス) 心拍センサー アームバンド](https://amzn.asia/d/faeu9gb)
 
+### スマートウォッチ
+Garmin　か Polar か？
 
