@@ -2,3 +2,33 @@
 ウォーキング、ジョギング、サイクリング中に、心拍数をモニタリングして一定範囲内で有酸素運動をしたい。
 
 スマートウォッチの画面は小さいので、運動しながらだと見づらい。今どきは、無線イアホンと連携できるらしいので、その方法を知りたい。
+# 心拍計
+チェストバンドで心臓付近にセンサを固定する方法と、スマートウォッチで手首で測る方法と、アームバンドで上腕や前腕で測る方法がある。
+正確性は　チェストバンド > アームバンド > 手首　ということらしい。
+
+チェストバンドはやや着脱が面倒くさい。以前、 Suunt のものと simano cyclink という2種類のものを持っている。
+スマートウォッチ も持っている。しかし、画面が小さすぎて見づらいのと、所定の心拍数を超えた時にバイブレーションや音で知らせる機能が付いていない古いモデル。
+
+なので。アームバンド式で計測し、ジョギング時にはスマートウォッチで、サイクリング時にはサイクルコンピュータに表示させたい。
+
+- [Polar Verity Sense](https://amzn.asia/d/b1uH2FW)
+- [COROS (カロス) 心拍センサー アームバンド](https://amzn.asia/d/faeu9gb)
+
+# スマートウォッチ
+Garmin　か Polar か？ と思ったら、今ではこれらと比べて遜色ない機能で安価なものが出ていた！
+
+- Garmin [Forerunner 165](https://www.garmin.co.jp/products/wearables/forerunner-165-black/) Amazon: Garmin [Forerunner 165](https://amzn.asia/d/eaFu51j) ￥35,387 税込
+- Garmin [vívoactive 6](https://www.garmin.co.jp/products/wearables/vivoactive-6-black/?src=cmpr_h) Amazon: [vívoactive 6](https://amzn.asia/d/dfbAfSf)￥44,136 税込
+
+- Polar [Pacer](https://www.polar.com/ja/pacer?sku=900102174) ￥29,700 Amazon:[Pacer](https://amzn.asia/d/5pqqvyA) ￥27,000 税込
+
+- Coros [Pace 3](https://jp.coros.com/pace3) Amazon Coros [Pace 3](https://amzn.asia/d/4g0uiB0)
+- Coros [Pace Pro](https://jp.coros.com/pacepro) マップ機能とAmoled液晶が売り Amazon Coros [Pace Pro](https://amzn.asia/d/2HRPOPk)
+
+# 無線イアホン
+ジョギング中やサイクリング中に音声で知らせてもらうには無線イアホンが必要となる。
+
+- []()
+- []()
+- []()
+- []()
