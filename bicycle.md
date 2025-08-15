@@ -87,11 +87,24 @@
 - [COROS (カロス) 心拍センサー アームバンド](https://amzn.asia/d/faeu9gb)
 
 ### スマートウォッチ
-Garmin　か Polar か？
+Garmin　か Polar か？ と思ったら、今ではこれらと比べて遜色ない機能で安価なものが出ていた！
 
 - Garmin [Forerunner 165](https://www.garmin.co.jp/products/wearables/forerunner-165-black/)
 - Amazon: Garmin [Forerunner 165](https://amzn.asia/d/eaFu51j)
 
 - Polar [Pacer](https://www.polar.com/ja/pacer?sku=900102174)
   Amazon:[Pacer](https://amzn.asia/d/5pqqvyA)
+
+- Coros [Pace 3](https://jp.coros.com/pace3)
+-- Amazon Coros [Pace 3](https://amzn.asia/d/4g0uiB0)
+- Coros [Pace Pro](https://jp.coros.com/pacepro) マップ機能とAmoled液晶が売り
+-- Amazon Coros [Pace Pro](https://amzn.asia/d/2HRPOPk)
+
+### 無線イアホン
+ジョギング中やサイクリング中に音声で知らせてもらうには無線イアホンが必要となる。
+
+- []()
+- []()
+- []()
+- []()
 
