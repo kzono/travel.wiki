@@ -5,7 +5,9 @@
 ## 結論
 色々情報収集した結果、下記の組み合わせが良さそう。
 
-- [COROS心拍センサー](https://jp.coros.com/heart-rate-monitor) [Amazon 価格](https://amzn.asia/d/jd5MnBv)
+- [COROS心拍センサー](https://jp.coros.com/heart-rate-monitor) [Amazon 価格](https://amzn.asia/d/jd5MnBv)　￥10,890 税込
+- [Garmin Forerunner 165](https://www.garmin.co.jp/products/wearables/forerunner-165-black/)　[Amazon 価格](https://amzn.asia/d/eaFu51j) ￥35,387 税込
+- []()
 
 # 心拍計
 チェストバンドで心臓付近にセンサを固定する方法と、スマートウォッチで手首で測る方法と、アームバンドで上腕や前腕で測る方法がある。
