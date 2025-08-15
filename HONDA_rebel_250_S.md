@@ -13,6 +13,15 @@ HONDA rebel 250 S
 
 ## リアキャリア
 キャンプツーリングを考えると、リアキャリアは必須。荷物量が多くなるので、耐重量を重視する。
+
+エンデュランス製リアキャリアはダブルでつけられることが判明！(2025/08/16)
+
+- [ツーリングキャンプ特集](https://www.rakuten.ne.jp/gold/endurance/contents/feature/camp_rebel_r.html)
+- [リアキャリア　	EJ800REBA1](https://endurance-parts.com/EJ800REBA1)
+- [リアキャリア バックレスト付き](https://endurance-parts.com/view/item/000000003190?category_page_id=carrier-01)
+
+以下はシングルキャリア。
+
 - [レブル250・レブル500のおすすめリアキャリア10選を比較](https://bike-carry.com/rebel-rear-carrier/)
 - [スペシャルパーツ武川(TAKEGAWA) リアキャリア レブル250(MC49)/500(PC60) 09-11-0329](https://amzn.asia/d/24QGv0U)
 
