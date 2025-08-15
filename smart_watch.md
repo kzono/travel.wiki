@@ -27,9 +27,11 @@ Garmin　か Polar か？ と思ったら、今ではこれらと比べて遜色
 - Amazon:[Pacer](https://amzn.asia/d/5pqqvyA) ￥27,000 税込
 - 本家 [Ignite 3](https://www.polar.com/ja/ignite3) ￥53,900
 - Amazon [Ignite 3](https://amzn.asia/d/feB0KWH)￥41,418 税込
-
-- Coros [Pace 3](https://jp.coros.com/pace3) Amazon Coros [Pace 3](https://amzn.asia/d/4g0uiB0)￥33,000 税込
-- Coros [Pace Pro](https://jp.coros.com/pacepro) マップ機能とAmoled液晶が売り Amazon Coros [Pace Pro](https://amzn.asia/d/2HRPOPk) ￥54,340 税込
+## Coros
+- 本家 [Pace 3](https://jp.coros.com/pace3)
+- Amazon [Pace 3](https://amzn.asia/d/4g0uiB0)￥33,000 税込
+- 本家 [Pace Pro](https://jp.coros.com/pacepro) マップ機能とAmoled液晶が売り
+- Amazon [Pace Pro](https://amzn.asia/d/2HRPOPk) ￥54,340 税込
 
 # 無線イアホン
 ジョギング中やサイクリング中に音声で知らせてもらうには無線イアホンが必要となる。
