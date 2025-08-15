@@ -74,5 +74,5 @@
 
 ### サイクルウェア
 
-### [スポーツウォッチ]()
+### [スポーツウォッチ](https://github.com/kzono/travel/wiki/smart_watch)
 
