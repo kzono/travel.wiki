@@ -43,7 +43,7 @@ Garmin　か Polar か？ と思ったら、今ではこれらと比べて遜色
 # 無線イアホン
 ジョギング中やサイクリング中に音声で知らせてもらうには無線イアホンが必要となる。
 
-- []()
-- []()
-- []()
-- []()
+- shogz [OpenRun Pro 2](https://jp.shokz.com/products/openrun-pro2?variant=41628610297904)27,880円(税込)
+- [Amazon 価格](https://amzn.asia/d/b94FqRM)　￥27,880 税込
+- Sony [FloatRun](https://www.sony.jp/headphone/products/FloatRun/?srsltid=AfmBOoqMOnAHnFehaq7SeUJ_oHSO2XRRNIXJx-YrKXC0BZnE4mahOT-u)　18,700 円(税込)
+- [Amazon 価格](https://amzn.asia/d/8qKFe3h)￥13,880 税込
