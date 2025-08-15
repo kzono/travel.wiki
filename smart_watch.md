@@ -24,8 +24,8 @@ Garmin　か Polar か？ と思ったら、今ではこれらと比べて遜色
 
 ## Polar
 - 本家　[Pacer](https://www.polar.com/ja/pacer?sku=900102174) ￥29,700 
-- Amazon:[Pacer](https://amzn.asia/d/5pqqvyA) ￥27,000 税込
-- 本家 [Ignite 3](https://www.polar.com/ja/ignite3) ￥53,900
+- Amazon:[Pacer](https://amzn.asia/d/5pqqvyA) ￥27,000 税込 MIP
+- 本家 [Ignite 3](https://www.polar.com/ja/ignite3) ￥53,900 amoled
 - Amazon [Ignite 3](https://amzn.asia/d/feB0KWH)￥41,418 税込
 ## Coros
 - 本家 [Pace 3](https://jp.coros.com/pace3)
