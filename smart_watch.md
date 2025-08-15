@@ -7,7 +7,8 @@
 
 - [COROS心拍センサー](https://jp.coros.com/heart-rate-monitor) [Amazon 価格](https://amzn.asia/d/jd5MnBv)　￥10,890 税込
 - [Garmin Forerunner 165](https://www.garmin.co.jp/products/wearables/forerunner-165-black/)　[Amazon 価格](https://amzn.asia/d/eaFu51j) ￥35,387 税込
-- []()
+- Sony [FloatRun](https://www.sony.jp/headphone/products/FloatRun/?srsltid=AfmBOoqMOnAHnFehaq7SeUJ_oHSO2XRRNIXJx-YrKXC0BZnE4mahOT-u)　18,700 円(税込) [Amazon 価格](https://amzn.asia/d/8qKFe3h)￥13,880 税込
+
 
 # 心拍計
 チェストバンドで心臓付近にセンサを固定する方法と、スマートウォッチで手首で測る方法と、アームバンドで上腕や前腕で測る方法がある。
@@ -42,6 +43,8 @@ Garmin　か Polar か？ と思ったら、今ではこれらと比べて遜色
 
 # 無線イアホン
 ジョギング中やサイクリング中に音声で知らせてもらうには無線イアホンが必要となる。
+
+shogz は骨伝導、Sony は骨伝導ではなく、スピーカーを耳から話した場所に保持するタイプ。
 
 - shogz [OpenRun Pro 2](https://jp.shokz.com/products/openrun-pro2?variant=41628610297904)27,880円(税込)
 - [Amazon 価格](https://amzn.asia/d/b94FqRM)　￥27,880 税込
