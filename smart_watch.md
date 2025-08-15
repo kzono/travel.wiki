@@ -17,9 +17,9 @@
 # スマートウォッチ
 Garmin　か Polar か？ と思ったら、今ではこれらと比べて遜色ない機能で安価なものが出ていた！
 ## Garmin
-- 本家 [Forerunner 165](https://www.garmin.co.jp/products/wearables/forerunner-165-black/)
+- 本家 [Forerunner 165](https://www.garmin.co.jp/products/wearables/forerunner-165-black/)　MIP
 - Amazon [Forerunner 165](https://amzn.asia/d/eaFu51j) ￥35,387 税込
-- 本家 [vívoactive 6](https://www.garmin.co.jp/products/wearables/vivoactive-6-black/?src=cmpr_h)
+- 本家 [vívoactive 6](https://www.garmin.co.jp/products/wearables/vivoactive-6-black/?src=cmpr_h)　amoled
 - Amazon: [vívoactive 6](https://amzn.asia/d/dfbAfSf)￥44,136 税込
 
 ## Polar
