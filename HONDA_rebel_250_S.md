@@ -63,9 +63,14 @@ TERAシリーズで揃えると、一つの鍵で、トップケースとサイ�
 
 【サイドケース】
 - [GIVI DLM30B TREKKER DOLOMITI（ブラックライン）](https://www.daytona.co.jp/products/detail/98634/)
-- [GIVI ジビ E21N E22N SB2000 取り付け ニアケース サイドケース サイドボックス 汎用ホルダー [並行輸入品]](https://amzn.asia/d/hb2QtNi)
+
+開口部が横開きではなく上開きで良いならば、下記のほうが上記2つ買うより安上がりにはなる。
+
+- [GIVI DLMK36B PACK2 TREKKER DOLOMITI（ブラックライン）36L（左右セット）](https://www.daytona.co.jp/products/detail/26016/)
 
 このケースをサイドケースとして使う場合には、取り付け用専用部品はないらしく、汎用ステーを組み合わせて何とか固定するしかないらしい（汗
+- [GIVI PL9050]()　SB2000の後継らしい。
+- [GIVI ジビ E21N E22N SB2000 取り付け ニアケース サイドケース サイドボックス 汎用ホルダー [並行輸入品]](https://amzn.asia/d/hb2QtNi)
 
 rebel1100 にこれをサイドけーすとして付けている動画を発見！
 - [レブル1100にGIVIのケースを取り付けてキャンツー仕様にしました[レブル1100DCT]](https://youtu.be/CPiys2NIVy0?si=ivfaWsQyeEDzP0E1)
