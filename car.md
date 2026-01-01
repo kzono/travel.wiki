@@ -6,9 +6,11 @@
 - SUZUKI EVERY
 ## 普通車
 - TOYOTA SIENTA
-- TOYOTA VOXY
+- TOYOTA NOAH/VOXY
 - HONDA FREED+
-- HONDA STEP WAGON
+- HONDA STEP WGN
+
+広さならばステップワゴン。3列めが跳ね上げ式ではない点もよい。しかし。ステップワゴンには1500Wの電源はない。走行中にポータブルバッテリーを充電するには、別途オルタネーターチャージャーが必要になる。その点、NOAH/VOXY であれば、1500Wの電源がついているので、ポータブル電源を走行中に充電することがかんたんにできる。
 
 
 
