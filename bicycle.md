@@ -24,7 +24,7 @@
 - サイクルベースアサヒ 24%OFF! [FARNA DISC 105](https://ec.cb-asahi.co.jp/catalog/products/B04BF9358E2A48D09C50CA9401223C1D) ¥189,772(税込)
 
 ★　予算を３０万円まで上げると、カーボンフォークなモデルを買えるようになる。9kg を切る重さ！
-- [Giant Defy Advanced 2](https://www.giant-bicycles.com/jp/defy-advanced-2-2026)8.9kg
+- [Giant Defy Advanced 2](https://www.giant-bicycles.com/jp/defy-advanced-2-2026)　8.9kg
 
 
 # クロスバイク
