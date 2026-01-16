@@ -23,6 +23,10 @@
 - Khodaabloom [FARNA DISC 105](https://www.khodaa-bloom.com/bikes/farna/farna-disc-105/) 9.0kg(500mm)
 - サイクルベースアサヒ 24%OFF! [FARNA DISC 105](https://ec.cb-asahi.co.jp/catalog/products/B04BF9358E2A48D09C50CA9401223C1D) ¥189,772(税込)
 
+★　予算を３０万円まで上げると、カーボンフォークなモデルを買えるようになる。9kg を切る重さ！
+- [Giant Defy Advanced 2](https://www.giant-bicycles.com/jp/defy-advanced-2-2026)8.9kg
+
+
 # クロスバイク
 今どきのクロスバイクは油圧ディスクブレーキに移行してきており、内装式でスッキリした見た目になっている。
 - Giant [Escape RX 2 Disc](https://www.giant-bicycles.com/jp/escape-rx-2-disc-2026)　11.2kg
