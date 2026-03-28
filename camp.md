@@ -11,22 +11,31 @@
 - アルコール
 - 灯油
 - ホワイトガソリン
-などがある。アルコールは火力が弱い。ホワイトガソリンは値段が高い。灯油はホワイトガソリンより早く減る（らしい）。これらの複数の燃料に対応しているストーブがいくつかある。
+
+などがある。アルコールは火力が弱い。ホワイトガソリンは値段が高い。灯油はホワイトガソリンより早く減る（らしい）。しかし、灯油の価格は断然安く、しかも火力は十分。
+なので、日本一周キャンプツーリングであれば、灯油のメリットが大きい。
+
+これらの複数の燃料に対応しているストーブがいくつかある。
 
 - [赤ガス（レギュラーガソリン）を使える「マルチフューエルストーブ」はバイクキャンプと相性よし！](https://mc-web.jp/life/87251/#google_vignette)
 - [【2025年最新】ガソリンバーナーのおすすめ人気ランキング10選](https://camphack.nap-camp.com/3060)
 
-- MSR Dragonfly
-- MSR Whisper Lite International
-- [Optimus NOVA](https://www.amazon.co.jp/%E3%82%AA%E3%83%97%E3%83%86%E3%82%A3%E3%83%9E%E3%82%B9-OPTIMUS-11010-NOVA/dp/B001MP5TM6)
-- [Optimus polaris](https://www.amazon.co.jp/Optimus-Unisex-Polaris-Optifuel-Stove/dp/B00SVD6368?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&ref_=fplfs&psc=1&smid=A2BFR6KH3V76CM)
-- [SOTO Muka ストーブ](https://camphack.nap-camp.com/792)
-- SOTO
-- Primo's
+- [MSR Dragonfly](https://amzn.asia/d/05aBclwR) ガソリン, 軽油（ディーゼル）, 灯油
+- [MSR Whisper Lite International](https://amzn.asia/d/05aBclwR)　ガソリン, 軽油（ディーゼル）, 灯油
+- [Optimus NOVA](https://amzn.asia/d/0f23Gfu4)　ガソリン, 軽油（ディーゼル）, 灯油
+- [Optimus polaris](https://www.amazon.co.jp/Optimus-Unisex-Polaris-Optifuel-Stove/dp/B00SVD6368)　ガソリン, 軽油（ディーゼル）, 灯油、ガス
+- [SOTO Storm Breaker SOD-374](https://shop.shinfuji.co.jp/products/sod-374) ガス(OD缶)とガソリンに対応。　灯油は使えない。
+
+メインのストーブとしては、polaris にする。基本は灯油で使うが、いざというときにはガソリンやガスも使える。
+
+サブのストーブとして、ガス(CB缶）を使えるものも良さそう。OD缶に比べてCB缶（いわゆる普通のカセットコンロ用ガスボンベ）は安価であり、しかも日本国内どこでも買える。
+
+- [SOTO TrekMaster ST-331](https://shop.shinfuji.co.jp/products/st-331)
+
+
 ## ライター（とマッチ）
 - SOTO 本家 [SOTO スライドガストーチ　ST-487](https://shop.shinfuji.co.jp/products/st-487)
 - Amazon [SOTO スライドガストーチ　ST-487](https://amzn.asia/d/9MlhDSM)
-
 
 - SOTO 本家 [SOTO スライドガストーチ　ST-480C　](https://soto.shinfuji.co.jp/products/st-480c/)
 - Amazon [SOTO スライドガストーチ　ST-480C](https://amzn.asia/d/6S1fiGu)
