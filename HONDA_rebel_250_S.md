@@ -64,16 +64,27 @@ TERAシリーズで揃えると、一つの鍵で、トップケースとサイ�
 【サイドケース】
 - [GIVI DLM30B TREKKER DOLOMITI（ブラックライン）](https://www.daytona.co.jp/products/detail/98634/)
 
+こちらのほうが容量が大きく、２通りの開け方ができる。
+
+- [GIVI TRK33B TREKKER（ブラックライン）33L](https://www.daytona.co.jp/products/detail/92794/)
+
 開口部が横開きではなく上開きで良いならば、下記のほうが上記2つ買うより安上がりにはなる。
 
 - [GIVI DLMK36B PACK2 TREKKER DOLOMITI（ブラックライン）36L（左右セット）](https://www.daytona.co.jp/products/detail/26016/)
 
 このケースをサイドケースとして使う場合には、取り付け用専用部品はないらしく、汎用ステーを組み合わせて何とか固定するしかないらしい（汗
-- [GIVI PL9050]()　SB2000の後継らしい。
+
 - [GIVI ジビ E21N E22N SB2000 取り付け ニアケース サイドケース サイドボックス 汎用ホルダー [並行輸入品]](https://amzn.asia/d/hb2QtNi)
 
 rebel1100 にこれをサイドけーすとして付けている動画を発見！
 - [レブル1100にGIVIのケースを取り付けてキャンツー仕様にしました[レブル1100DCT]](https://youtu.be/CPiys2NIVy0?si=ivfaWsQyeEDzP0E1)
+
+残念ながら、SB2000 は日本では入手困難。個人輸入も難しそう。むしろ、他車用のステー＋汎用ステーの組み合わせが有望。
+
+- [GIVI PL3116 フィッティング（サイド）V-STROM250（'17～'23）](https://www.daytona.co.jp/products/detail/99823/)
+- [GIVI PL1121 HONDA CB500X 400X 対応](https://www.monotaro.com/g/02734894/)
+
+
 ### coocase
 givi よりやすいよさげなトップケースを発見！
 - 本家　[coocase トップボックス Q3 65L ブラック](https://www.big-advance.site/c/157/2501/works/detail/32)
