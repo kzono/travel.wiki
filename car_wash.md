@@ -102,6 +102,9 @@
 また、タイヤ館は確かにウルトの防錆施工サービスを行っているらしい。
 - [タイヤ館　福岡西店のブログ記事　下回りウルト防錆‼️](https://www.taiyakan.co.jp/shop/fukuokanishi/recommend/1412844/)
 
+効果は1年ほど。価格は1万円程度（https://www.taiyakan.co.jp/shop/mitaka/services/）
+
+
 # オートバイ
 
 ## ガラスコーティング
