@@ -50,7 +50,8 @@
 # 北陸
 
 # 山陰
-
+## 山口県
+- [萩阿武川温泉公園](https://hagiabugawaonsenpark.jimdofree.com/)
 # 山陽
 
 # 四国
