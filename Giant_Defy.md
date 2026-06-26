@@ -5,5 +5,6 @@
 
 エンデュランスロードについて情報収集した結果、Giant Defy が良さそう、ということになった。
 
-# Defy Advanced 3
-# Defy Advanced 2
+## Defy の種類
+- Advanced 3
+- Advanced 2
