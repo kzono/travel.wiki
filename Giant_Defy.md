@@ -6,8 +6,8 @@
 エンデュランスロードについて情報収集した結果、Giant Defy が良さそう、ということになった。
 
 ## Defy の種類
-- Advanced 3
-- Advanced 2
+- [Advanced 3](https://www.giant-bicycles.com/jp/defy-advanced-3)
+- [Advanced 2](https://www.giant-bicycles.com/jp/defy-advanced-2)
 
 # チューブレスレディ（TLR）
 
