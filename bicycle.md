@@ -54,6 +54,10 @@
 ### 鍵
 自宅で使うもの
 
+- [(Panasonic) U型ロック](https://amzn.asia/d/01yj0gJF)
+- [ABUS(アブス) チェーンロック](https://amzn.asia/d/0daPFt15)
+
+
 移動中に持ち歩き、駐車時に使うもの
 
 ### パンク修理キット
