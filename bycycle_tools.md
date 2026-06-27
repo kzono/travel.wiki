@@ -28,7 +28,11 @@
 - [PRO BIKE TOOL(プロバイクツール) 1/4インチ ドライブクリックトルクレンチセット – 2~20Nm](https://amzn.asia/d/0cHInf6Q)
 
 # 自宅用工具類
+## トルクレンチ
 - [SK11(エスケー11) デジタルトルクレンチ 差込角 9.5mm 3~60N・m SDT3-060](https://amzn.asia/d/0gKdQYwk)
 - [SK11(エスケー11) 2WAYエクステンションバー WOBBLE 差込角9.5mm×75・150・250mm SEB-303M](https://amzn.asia/d/01oWYXeZ)
 - [DURAXIONトルクレンチ バイク セット3点組 プレセット型 差込角9.5 mm (3/8インチ) 5-70N.m](https://amzn.asia/d/07LNvBTq)
+
+## 六角レンチ
+- [Wera(ヴェラ) 05073593001 | 950SPKL/9SMN マルチカラーヘックスキーセット 1.5~10.0mm ブラックレーザー仕上げ六角レンチ9本セット ](https://amzn.asia/d/09eLq5RX)
 
