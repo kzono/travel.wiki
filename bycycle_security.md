@@ -14,5 +14,5 @@
 ## ブレードロック
 - [BORDO LITE 6055K/85　（キー）](https://amzn.asia/d/09i96vYb)
 - [BORDO LITE 6055C/85 SH （ダイヤル式）](https://amzn.asia/d/0d27WTEr)
-
--[ABUS Cobra 120 (120cm)](https://amzn.asia/d/08bRlSVM)
+- [ABUS Cobra 120 (120cm)](https://amzn.asia/d/08bRlSVM)
+- [(クリプトナイト) Kryptonite 自転車用U字ロック ケーブル付き Evolution Mini-7 ](https://amzn.asia/d/0h9reiUq)
