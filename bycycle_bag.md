@@ -38,7 +38,7 @@ gemini による使い分けの指針。
 - [FAIRWEATHER half frame bag](https://amzn.asia/d/05AWQJ6S)
 - [FAIRWEATHER corner bag](https://amzn.asia/d/05XqJAcJ)
 - [APIDURA レーシング・フレームパック](https://www.alternative-bikes.com/item/item.php?page_no=&goods_code=B053&genre_code=&brand_code=&back_page=list%2Cphp)
-- [APIDURA NEWエクスペディションフレームバッグ](https://www.alternative-bikes.com/item/item.php?page_no=&goods_code=B108&genre_code=&brand_code=&back_page=list%2Cphp)
+- [APIDURA NEWエクスペディションフレームバッグ （2.8L/3.8L）](https://www.alternative-bikes.com/item/item.php?page_no=&goods_code=B108&genre_code=&brand_code=&back_page=list%2Cphp)
 - [APIDURA NEWエクスペディションフレームバッグ（4.3L/5.7L）](https://www.alternative-bikes.com/item/item.php?page_no=&goods_code=B109&genre_code=&brand_code=&back_page=list%2Cphp)
 - [APIDURA エアロシステム（フレームバッグ＋トップチューブバッグ）](https://www.alternative-bikes.com/item/item.php?page_no=&goods_code=B103&genre_code=&brand_code=&back_page=list%2Cphp)
 
