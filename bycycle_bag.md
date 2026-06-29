@@ -35,6 +35,10 @@ gemini による使い分けの指針。
 
 # フレームバッグ
 - [フレームバッグ](https://amzn.asia/d/08FvvUBU)
+- [FAIRWEATHER half frame bag](https://amzn.asia/d/05AWQJ6S)
+- [FAIRWEATHER corner bag](https://amzn.asia/d/05XqJAcJ)
+- []()
+
 
 # フロントバッグ
 - [フロントバッグ](https://amzn.asia/d/0fsX4pv1)
