@@ -25,6 +25,8 @@ gemini による使い分けの指針。
 - [GORIX のサイト](https://www.gottsuprice.jp/)
 - [ROCKBROSのサイト](https://rockbros.jp/)
 - [TOPEAK のサイト](https://topeak.jp/)
+- [ostrichのサイト](https://ostrich-az.com/)
+- [RAPHAのサイト](https://www.rapha.cc/jp/ja)
 
 # サドルバッグ
 - [TOPEAK エアロ ウェッジ パック](https://amzn.asia/d/0cqSHOPp)
@@ -38,7 +40,7 @@ gemini による使い分けの指針。
 - [フロントバッグ](https://amzn.asia/d/0fsX4pv1)
 - [Rhinowalk](https://amzn.asia/d/0dPLfziv)
 - [rapha バーバッグ 2L（クリップ式）](https://www.rapha.cc/jp/ja/product/%E3%83%90%E3%83%BC-%E3%83%90%E3%83%83%E3%82%B0/BBA02XXBLK)
-- [オーストリッチ　スマートツインパック]()
+- [オーストリッチ　スマートツインパック](https://amzn.asia/d/068iawNS)
 - [R250](https://amzn.asia/d/0hZpxmrr)
 - [ROCKBROS ハンドルバーバッグ 2L](https://amzn.asia/d/0663Mjjr)
 - [GORIX GX-AMIGO](https://amzn.asia/d/0h8FgKGS)
