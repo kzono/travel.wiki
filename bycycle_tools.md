@@ -22,6 +22,7 @@
 
 ## エアポンプ
 - 携帯電動エアポンプ[CYCPLUS AS2 ULTRA ](https://amzn.asia/d/0bhFCREa)
+- [Panaracer ワンタッチミニポンプ](https://amzn.asia/d/076CEeFm)
 
 ## トルクレンチ
 - [(TOPEAK/トピーク)(自転車用工具)ナノ トルクボックス DX](https://amzn.asia/d/0dHslYZD)
