@@ -35,7 +35,7 @@ gemini による使い分けの指針。
 - [フロントバッグ](https://amzn.asia/d/0fsX4pv1)
 - [Rhinowalk](https://amzn.asia/d/0dPLfziv)
 - [rapha バーバッグ 2L（クリップ式）](https://www.rapha.cc/jp/ja/product/%E3%83%90%E3%83%BC-%E3%83%90%E3%83%83%E3%82%B0/BBA02XXBLK)
-
+- [オーストリッチ　スマートツインパック]()
 
 # ツールボトル
 - [ALLMIGHT ツールボトルロング](https://amzn.asia/d/0d4oeFID)
