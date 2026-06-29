@@ -20,3 +20,5 @@
 - [Kryptonite(クリプトナイト) バイク用ケーブル ブラック×オレンジ 1200mm クリプトフレックス ループドケーブル 210818](https://amzn.asia/d/00ExsRYS)
 
 [BORDO LITE 6055K/85　（キー）](https://amzn.asia/d/09i96vYb)　と  [KRYPTONITE クリプトフレックス ケーブル 2,130mm　LKW12700](https://amzn.asia/d/0hqDvJaw) の組み合わせにしようと思う。
+[BORDO LITE 6055K/85　（キー）](https://amzn.asia/d/09i96vYb)は、フレーム（ドリンクホルダー）に固定できる。
+クリプトフレックス ケーブルは、フロントバッグに入りそう。
