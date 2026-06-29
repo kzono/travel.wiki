@@ -16,3 +16,5 @@
 - [BORDO LITE 6055C/85 SH （ダイヤル式）](https://amzn.asia/d/0d27WTEr)
 - [ABUS Cobra 120 (120cm)](https://amzn.asia/d/08bRlSVM)
 - [(クリプトナイト) Kryptonite 自転車用U字ロック ケーブル付き Evolution Mini-7 ](https://amzn.asia/d/0h9reiUq)
+- [KRYPTONITE(クリプトナイト) ロック クリプトフレックス ケーブル 2,130mm　LKW12700](https://amzn.asia/d/0hqDvJaw)
+- [Kryptonite(クリプトナイト) バイク用ケーブル ブラック×オレンジ 1200mm クリプトフレックス ループドケーブル 210818](https://amzn.asia/d/00ExsRYS)
