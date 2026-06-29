@@ -21,7 +21,10 @@ gemini による使い分けの指針。
 パニアバッグ | 後輪の横（キャリア要） | 10L 〜 40L以上 | パソコン、本格的なキャンプ道具 | 大（重くなるが低重心で安定）
 
 
-
+# 主なメーカー
+- [GORIX のサイト](https://www.gottsuprice.jp/)
+- [ROCKBROSのサイト](https://rockbros.jp/)
+- [TOPEAK のサイト](https://topeak.jp/)
 
 # サドルバッグ
 - [TOPEAK エアロ ウェッジ パック](https://amzn.asia/d/0cqSHOPp)
@@ -36,6 +39,12 @@ gemini による使い分けの指針。
 - [Rhinowalk](https://amzn.asia/d/0dPLfziv)
 - [rapha バーバッグ 2L（クリップ式）](https://www.rapha.cc/jp/ja/product/%E3%83%90%E3%83%BC-%E3%83%90%E3%83%83%E3%82%B0/BBA02XXBLK)
 - [オーストリッチ　スマートツインパック]()
+- [R250](https://amzn.asia/d/0hZpxmrr)
+- [ROCKBROS ハンドルバーバッグ 2L](https://amzn.asia/d/0663Mjjr)
+- [GORIX GX-AMIGO](https://amzn.asia/d/0h8FgKGS)
+- [GORIX DeviGU](https://amzn.asia/d/0akxe588)
+- [GORIX DeviSuge](https://amzn.asia/d/0i0A7Gb7)
+
 
 # ツールボトル
 - [ALLMIGHT ツールボトルロング](https://amzn.asia/d/0d4oeFID)
