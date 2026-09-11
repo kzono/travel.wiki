@@ -5,6 +5,13 @@ HONDA rebel 250 S
  - [デイトナ(Daytona) バイク用 エンジンガード レブル250/500(17-21) / CL250/500(23)専用 φ25.4 パイプエンジンガード アッパー(ロワーとの同時装着不可) 99258](https://amzn.asia/d/1Iaf0gw)
  - [Kaedearエンジンガードプロテクター KDR-BHT1 (2個入り)](https://amzn.asia/d/0b2ZFL97)
 
+## 可倒式レバー
+2025年度版 レブル250 eクラッチ は、それ以前とハンドル経が変わっているので注意！
+- [Active STFレバー](https://www.acv.co.jp/brand_product_list1.php?brandcode=1&large_category=2&medium_category=114&small_category=421&searchtype=2&modelcode=174&yearcode=1&extraction_year=2025)
+- [Endurance アジャスタブルレバー左右セット スライド可倒式　JF531KYJS12／4573216094065](https://endurance-parts.com/view/item/000000001313?category_page_id=handle-12)
+ 
+
+
 ## ナックルガード
 転倒時にレバーだけでなくマスターシリンダーまで保護することができる。
 
