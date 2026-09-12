@@ -7,3 +7,17 @@
 - スマートモニター（ドライブレコーダー）
 - フォグランプ
 - Insta360
+
+# 電源ユニット
+ - Daytona D-Unit
+ - Kaedia
+
+# ETC
+# スマートモニター
+- Tanax AIO6-max
+
+# フォグランプ
+- kaedia []()
+
+# アクションカメラ
+- Insta360
