@@ -63,7 +63,19 @@
 
 ### チェーンロック
 自宅前の公園の金網フェンスに地球ロックできそうな気がする！
+
+色んな所がチェーンロックを出しているが、一番強力なのは
+
+- [KITACO ウルトラロボットアームロック（TDXシリーズ）](https://www.kitaco.co.jp/data/product/link/ultra_robt_armlock_tdx/ultra_armlock_tdx.html)
+- Amazon [キタコ(KITACO) ウルトラロボットアームロック(TDX-09)](https://amzn.asia/d/07bzrN9t)
+
+らしい。その分、お値段も一番高そう。
+
+他にも有名所として、デイトナやカエディア製もある。
 - [デイトナ(Daytona) バイク用 チェーンロック スチール合金製 42mm幅チェーン LEDライト付きキー1本付属 ストロンガーチェーンロック 2.0m 95398](https://amzn.asia/d/86UjOyJ)
+- [デイトナ(Daytona) バイク用 チェーンロック + U字ロック 鍵1本で2つのロック管理 チェーン2.0m ストロンガーロックセット 31253](https://amzn.asia/d/08GRFKzp)
+- [Kaedear(カエディア) バイク ロック + U字ロック 鍵 1ワンキー2ツーロック 長さ2000mm ワイド KDR-LK222S-2000](https://amzn.asia/d/05E2uIK1)
+
 - [Homwarm バイクロック チェーンロック バイク 自転車 ワイヤーロック φ(直径)22mm×1200ｍｍ 頑丈 盗難防止 鍵3本セット (きいろ)](https://amzn.asia/d/3ViQsIR)
 ### ディスクロック
 - [ABUS(アブス) バイク用ディスクロック ピクセルイエロー ディテクト7000RS1 (Detecto7000 RS1)](https://amzn.asia/d/57lIhNy)
