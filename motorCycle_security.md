@@ -35,3 +35,10 @@ rebel250 にトップケースと左右にパニアケースをつけること�
 - [デイトナ(Daytona) バイク用 チェーンロック + U字ロック 鍵1本で2つのロック管理 チェーン2.0m ストロンガーロックセット 31253](https://amzn.asia/d/06E6QT0K)
 - [Kaedear(カエディア) バイク ロック + U字ロック 鍵 1ワンキー2ツーロック 長さ2000mm ワイド KDR-LK222S-2000](https://amzn.asia/d/09KRCXjS)
 
+# ディスクロック
+傾斜センサと振動センサが付き、アラームのON/OFFをきりかえられるので、
+
+- [ABUS Detecto7000 RS1](https://amzn.asia/d/0i79SV7z)
+- [ABUS(アブス)ロックリマインダー (Memory Cable) イエロー 90cm 1646000014](https://amzn.asia/d/04xsAwZ2)
+
+これが一番良さそう。
