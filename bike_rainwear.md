@@ -7,3 +7,5 @@
 - [コミネ(Komine) バイク用ネオレインブーツカバー(ショート) RK-034](https://amzn.asia/d/06qH5caJ)
 
 ## 雨用グローブ
+
+- [kaedia KDR-MX-GL6](https://amzn.asia/d/0haTj9y7)
