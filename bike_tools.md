@@ -103,7 +103,8 @@ USB電源、ドラレコ、フォグランプなどの電装品を取り付け�
 - [キジマ(Kijima) 電動空気入れ スマートエアポンプ　2000mAh×3/11.1V 最大150PSI typeC充電 JP03 302-324
 ](https://amzn.asia/d/0bKRviIS)
 - [Kaedear(カエディア) バイク バッテリー＆DC12V 2600mah×2 7.4V 空気入れ 電動 エアーポンプ 電動空気入れ KDR-AP4](https://amzn.asia/d/0g2PXjif)
-- []()
+- [Daytona パンク修理キット](https://www.daytona.co.jp/products/detail/90407/)
+- [デイトナ(Daytona) バイク用 メンテナンススタンド リア用 リフトハンドル付き 有効長275-340mm イージーリフトアップスタンド ベベルギアタイプ 31576](https://amzn.asia/d/03nxb1EI)
 
 
 ## 応急処置資材（結束バンド／タイラップ、ビニールテープ等）
