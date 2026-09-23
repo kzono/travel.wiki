@@ -44,9 +44,10 @@
 レブルでよく使うトルク帯（10〜30N・m用と、20〜100N・m用）を揃えるとカバーしやすくなります。
 
 - [KTC　京都機械工具(KTC) 9.5sq.プレセット型トルクレンチGW050-03 [10~50N・m]](https://amzn.asia/d/0cRIryXx)
-- []()
 - [トネ(TONE) プレセット形トルクレンチ(ダイレクトセットタイプ) T3MN50 差込角9.5mm(3/8") ブラック 50N・m](https://amzn.asia/d/0cP10RZD)
 
+- [京都機械工具(KTC) デジラチェ 【9.5sq】 GEK060-R3-L](https://amzn.asia/d/04jDGSD5)
+- [トネ(TONE) ラチェットデジトルク T3DT60H 差込角9.5mm(3/8") ブラック 60N・m](https://amzn.asia/d/05sJ4N5y)
 - [トネ(TONE) ハンディデジトルク H3DT135 差込角9.5mm(3/8") ブラック 135N・m](https://amzn.asia/d/0gh1CQ7t)
 
 
