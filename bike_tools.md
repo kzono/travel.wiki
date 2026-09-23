@@ -91,6 +91,19 @@ USB電源、ドラレコ、フォグランプなどの電装品を取り付け�
 ## パーツクリーナー & ウエス（ペーパーウエス）
 油汚れの脱脂・清掃用。
 
+## ケミカル
+- [シェアラスター カーシャンプー](https://amzn.asia/d/0g2SvWEl)
+- [シュアラスター　バイクシャンプー](https://shop.surluster.jp/products/bike-shampoo)
+- [シュアラスター　ホイールクリーナー用スポンジブラシ](https://shop.surluster.jp/products/wheelcleaner-sponge)
+- [シェアラスター　ゼロクリーナー](https://shop.surluster.jp/products/zerocleaner)
+- [シェアラスター　ゼロフィニッシュ](https://shop.surluster.jp/products/zerofinish)
+- [シェアラスター　水滴拭き取りクロス](https://shop.surluster.jp/products/wipingcloth)
+- [EZ Detail ホイールブラシ](https://amzn.asia/d/0d45xfuW)
+- []()
+
+### オイル関係
+
+
 # 車載工具
 ツーリングを始め、常に車体と一緒に持ち歩く工具。
 
