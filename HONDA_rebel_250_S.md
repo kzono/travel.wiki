@@ -5,6 +5,14 @@ HONDA rebel 250 S
  - [デイトナ(Daytona) バイク用 エンジンガード レブル250/500(17-21) / CL250/500(23)専用 φ25.4 パイプエンジンガード アッパー(ロワーとの同時装着不可) 99258](https://amzn.asia/d/1Iaf0gw)
  - [Kaedearエンジンガードプロテクター KDR-BHT1 (2個入り)](https://amzn.asia/d/0b2ZFL97)
 
+## ハンドル
+レブルの純正ハンドルはライダーから「遠い」とよく言われる。ので、近づけるためにハンドルを交換するカスタムがよく行われている。有名なものとして
+- [キジマ(Kijima) レブル250/S('25-/8BK-MC49) バイクパーツ ハンドル バー 取り付け穴有り スチール製 マットブラック 204-3400](https://amzn.asia/d/09jb2Ooa)
+- [キジマ(Kijima) レブル250(2025y-) E-Clutc/S Edition用 バイクパーツ 204-3400用ロングクラッチワイヤー 65㎜ロング ブラック 202-9997](https://amzn.asia/d/0eG58lf3)
+
+2025年式のレブルはハンドルが変わった。それ以前のものならば、以下も候補だった。残念ながら、2025年式からは以下は使えない。
+- [デイトナ(Daytona) バイク用 ハンドル レブル250/500(17-23)専用 遠いハンドル対策 インナーウェイト145 マットブラック 15421](https://amzn.asia/d/06o5Vanh)
+
 ## 可倒式レバー
 2025年度版 レブル250 eクラッチ は、それ以前とハンドル経が変わっているので注意！
 - [Active STFレバー](https://www.acv.co.jp/brand_product_list1.php?brandcode=1&large_category=2&medium_category=114&small_category=421&searchtype=2&modelcode=174&yearcode=1&extraction_year=2025)
